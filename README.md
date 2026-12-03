@@ -12,10 +12,10 @@
 
 ### Notebook environment
 
-The Step 8 statistical analysis requires SciPy 1.18.1. Install it into the same Python environment used by the notebook kernel:
+The Step 8 statistical analysis requires SciPy 1.18.1. The Step 11 offline logistic-regression baseline uses scikit-learn 1.9.1. Install both into the same Python environment used by the notebook kernel:
 
 ```bash
-python -m pip install scipy==1.18.1
+python -m pip install scipy==1.18.1 scikit-learn==1.9.1
 ```
 
 ## Data inventory

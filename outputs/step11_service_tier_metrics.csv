@@ -1,0 +1,7 @@
+method,service_tier,consignments,actual_missed_promises,selected_for_intervention,true_positives,false_positives,false_negatives,true_negatives,precision_missed_promise,recall_missed_promise
+Logistic regression,Priority,1681,693,619,358,261,335,727,0.5783521809369951,0.5165945165945166
+Logistic regression,Same-day,1941,540,355,184,171,356,1230,0.5183098591549296,0.34074074074074073
+Logistic regression,Standard,3441,620,181,80,101,540,2720,0.4419889502762431,0.12903225806451613
+Departure-delay heuristic,Priority,1681,693,269,141,128,552,860,0.5241635687732342,0.20346320346320346
+Departure-delay heuristic,Same-day,1941,540,329,140,189,400,1212,0.425531914893617,0.25925925925925924
+Departure-delay heuristic,Standard,3441,620,557,147,410,473,2411,0.2639138240574506,0.23709677419354838
