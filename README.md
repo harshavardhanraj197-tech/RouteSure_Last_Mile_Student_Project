@@ -10,6 +10,14 @@
 4. Decide what one model prediction means and when it can be calculated.
 5. Investigate business hypotheses, build a historical feature set, and perform an offline baseline assessment.
 
+### Notebook environment
+
+The Step 8 statistical analysis requires SciPy 1.18.1. Install it into the same Python environment used by the notebook kernel:
+
+```bash
+python -m pip install scipy==1.18.1
+```
+
 ## Data inventory
 
 | Source table | Rows |
