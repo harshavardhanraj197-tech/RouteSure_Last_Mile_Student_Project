@@ -1,0 +1,84 @@
+transformation,feature,parameter,value,learned_on,details
+imputation,building_access_type,fill_value,Easy,training only,Training mode; missingness retained in building_access_type_missing; unknown source attribute.
+imputation,building_access_type,training_missing_count,792,training only,Unknown building-access attribute in the Step 9 matrix.
+imputation,days_since_last_maintenance,fill_value,49.68958333333333,training only,Training median; missingness retained in days_since_last_maintenance_missing; no earlier eligible maintenance event may have been found.
+imputation,days_since_last_maintenance,training_missing_count,88,training only,Missing value can represent no earlier eligible completed maintenance event.
+missingness,building_access_type_missing,train_missing_count,792,observed per partition,Indicator retained in the prepared dataset; source feature is building_access_type.
+missingness,days_since_last_maintenance_missing,train_missing_count,88,observed per partition,Indicator retained in the prepared dataset; source feature is days_since_last_maintenance.
+missingness,building_access_type_missing,validation_missing_count,198,observed per partition,Indicator retained in the prepared dataset; source feature is building_access_type.
+missingness,days_since_last_maintenance_missing,validation_missing_count,0,observed per partition,Indicator retained in the prepared dataset; source feature is days_since_last_maintenance.
+missingness,building_access_type_missing,test_missing_count,180,observed per partition,Indicator retained in the prepared dataset; source feature is building_access_type.
+missingness,days_since_last_maintenance_missing,test_missing_count,0,observed per partition,Indicator retained in the prepared dataset; source feature is days_since_last_maintenance.
+bucketing,departure_delay_minutes,requested_quantile_bins,4,training only,pandas qcut; no target values used.
+bucketing,departure_delay_minutes,actual_bucket_count,4,training only,duplicates='drop' reduces the number of groups if quantile edges repeat.
+bucketing,departure_delay_minutes,learned_edges,"[-12.0, 13.0, 28.0, 43.0, 97.0]",training only,Finite qcut edges; the original continuous feature is retained.
+bucketing,departure_delay_minutes,applied_outer_edges,"[-infinity, +infinity]",training edges reused,Values outside the training range map to the first or last bucket.
+bucketing,departure_delay_minutes,outside_training_range_count_train,0,observed per partition,Out-of-range values are assigned to the nearest edge bucket.
+bucketing,departure_delay_minutes,outside_training_range_count_validation,0,observed per partition,Out-of-range values are assigned to the nearest edge bucket.
+bucketing,departure_delay_minutes,outside_training_range_count_test,12,observed per partition,Out-of-range values are assigned to the nearest edge bucket.
+bucketing,departure_delay_minutes,Q1_learned_interval,"[-12.0, 13.0]",training only,Interval is left-closed for the first group and right-closed at each learned upper edge.
+bucketing,departure_delay_minutes,Q1_train_count,8252,same training edges applied,Count of commitments assigned to this bucket.
+bucketing,departure_delay_minutes,Q1_validation_count,1983,same training edges applied,Count of commitments assigned to this bucket.
+bucketing,departure_delay_minutes,Q1_test_count,1979,same training edges applied,Count of commitments assigned to this bucket.
+bucketing,departure_delay_minutes,Q2_learned_interval,"[13.0, 28.0]",training only,Interval is left-closed for the first group and right-closed at each learned upper edge.
+bucketing,departure_delay_minutes,Q2_train_count,7931,same training edges applied,Count of commitments assigned to this bucket.
+bucketing,departure_delay_minutes,Q2_validation_count,2464,same training edges applied,Count of commitments assigned to this bucket.
+bucketing,departure_delay_minutes,Q2_test_count,1864,same training edges applied,Count of commitments assigned to this bucket.
+bucketing,departure_delay_minutes,Q3_learned_interval,"[28.0, 43.0]",training only,Interval is left-closed for the first group and right-closed at each learned upper edge.
+bucketing,departure_delay_minutes,Q3_train_count,7996,same training edges applied,Count of commitments assigned to this bucket.
+bucketing,departure_delay_minutes,Q3_validation_count,1913,same training edges applied,Count of commitments assigned to this bucket.
+bucketing,departure_delay_minutes,Q3_test_count,1688,same training edges applied,Count of commitments assigned to this bucket.
+bucketing,departure_delay_minutes,Q4_learned_interval,"[43.0, 97.0]",training only,Interval is left-closed for the first group and right-closed at each learned upper edge.
+bucketing,departure_delay_minutes,Q4_train_count,7526,same training edges applied,Count of commitments assigned to this bucket.
+bucketing,departure_delay_minutes,Q4_validation_count,1500,same training edges applied,Count of commitments assigned to this bucket.
+bucketing,departure_delay_minutes,Q4_test_count,1532,same training edges applied,Count of commitments assigned to this bucket.
+scaling,promise_slack_minutes,training_mean,175.5479608894496,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,promise_slack_minutes,training_population_std_ddof_0,68.86371640867394,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,booking_lead_time_hours,training_mean,39.153810536368255,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,booking_lead_time_hours,training_population_std_ddof_0,14.289220414413721,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,planned_stop_number,training_mean,6.453997792146349,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,planned_stop_number,training_population_std_ddof_0,3.8406073900802276,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,planned_position_ratio,training_mean,0.5449929033275509,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,planned_position_ratio,training_population_std_ddof_0,0.2876950057076302,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,planned_service_minutes,training_mean,7.474351048730484,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,planned_service_minutes,training_population_std_ddof_0,2.602091053598388,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,geo_quality_score,training_mean,70.23367923040529,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,geo_quality_score,training_population_std_ddof_0,15.671462242640697,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,planned_stops,training_mean,11.907995584292697,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,planned_stops,training_population_std_ddof_0,3.0084390745589262,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,planned_distance_km,training_mean,28.793695000788517,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,planned_distance_km,training_population_std_ddof_0,7.802907253276684,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,planned_duration_minutes,training_mean,202.81614571834098,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,planned_duration_minutes,training_population_std_ddof_0,47.70825645807292,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,planned_stops_per_km,training_mean,0.42606343527079943,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,planned_stops_per_km,training_population_std_ddof_0,0.09725036384503244,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,planned_stops_per_hour,training_mean,3.5285189883173738,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,planned_stops_per_hour,training_population_std_ddof_0,0.3860146526545824,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,departure_delay_minutes,training_mean,28.358366188298376,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,departure_delay_minutes,training_population_std_ddof_0,21.074135063903416,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,loading_duration_minutes,training_mean,92.83551490301214,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,loading_duration_minutes,training_population_std_ddof_0,27.360057664564053,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,forecast_traffic_index,training_mean,0.5073533512064343,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,forecast_traffic_index,training_population_std_ddof_0,0.2052642804664329,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,forecast_rain_mm,training_mean,4.7156126793881095,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,forecast_rain_mm,training_population_std_ddof_0,6.61880079368593,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,forecast_wind_kph,training_mean,10.7749534773695,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,forecast_wind_kph,training_population_std_ddof_0,5.065923649029953,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,forecast_visibility_km,training_mean,9.048790411607003,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,forecast_visibility_km,training_population_std_ddof_0,1.8444493090940561,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,maintenance_count_90d,training_mean,0.8961993376439047,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,maintenance_count_90d,training_population_std_ddof_0,0.46945468336972945,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,days_since_last_maintenance,training_mean,53.41659064027756,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,days_since_last_maintenance,training_population_std_ddof_0,33.72371351653068,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,driver_tenure_days,training_mean,1690.803277414183,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,driver_tenure_days,training_population_std_ddof_0,790.8556817689952,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,rated_capacity_kg,training_mean,288.6331808862955,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,rated_capacity_kg,training_population_std_ddof_0,244.14746112828817,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,vehicle_age_days,training_mean,1696.7658069836514,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,vehicle_age_days,training_population_std_ddof_0,827.6250699818575,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,typical_access_score,training_mean,70.47470745939127,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,typical_access_score,training_population_std_ddof_0,12.7554945106684,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,avg_road_distance_km,training_mean,13.082876517899384,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,avg_road_distance_km,training_population_std_ddof_0,5.487807229374114,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.
+scaling,depot_dock_capacity,training_mean,99.71906639331335,training only,Z-score implementation choice; used unchanged in validation and test.
+scaling,depot_dock_capacity,training_population_std_ddof_0,15.216348337292297,training only,Z-score implementation choice; binary/categorical/trace/target fields are not scaled.

@@ -1,0 +1,4 @@
+partition,calendar_start_inclusive,calendar_end_exclusive,first_departure,last_departure,records,unique_consignments,routes,operating_days,on_time_target_0,missed_promise_target_1,missed_promise_rate,deadline_passed_at_dispatch
+train,2025-01-01,2026-01-01,2025-01-03 07:50:00,2025-12-31 13:46:00,31705,31705,2853,363,23295,8410,0.2652578457656521,11
+validation,2026-01-01,2026-04-01,2026-01-01 09:30:00,2026-03-31 16:06:00,7860,7860,707,90,5950,1910,0.2430025445292621,1
+test,2026-04-01,2026-07-01,2026-04-01 10:11:00,2026-06-16 11:29:00,7063,7063,640,77,5210,1853,0.2623531077445845,0
